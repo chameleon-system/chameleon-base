@@ -441,7 +441,7 @@ $sListQueryFiltered = str_replace('$$langID$$', '".$this->iLanguageId."', $sList
                         $sContent = $sNameFieldCallbackFunction($sContent, $this->sqlData, $sNameColumn);
                     }
                 } else {
-                    $sContent = "<?php echo $aTableConf['translation']; ?>";
+                    $sContent = <?php echo var_export($aTableConf['translation'], true); ?>;
                 }
 
                 $this->SetInternalCache('recordName', $sContent);
