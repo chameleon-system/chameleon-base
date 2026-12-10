@@ -161,7 +161,7 @@ class TableEditorExtranetUser extends TCMSTableEditor
     /**
      * @return never-returns - Ends request by redirecting
      */
-    private function redirectUserToTokenLoginOnPortal(string $userId, TdbCmsPortal $portal): void
+    protected function redirectUserToTokenLoginOnPortal(string $userId, TdbCmsPortal $portal): void
     {
         $token = $this->loginTokenService()->createTokenForUser(
             $userId,
